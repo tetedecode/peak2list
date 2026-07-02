@@ -1,0 +1,89 @@
+project_id = "datrwwzugvsxitjbalhy"
+
+[functions]
+  [functions.admin-create-user]
+    verify_jwt = false
+  [functions.admin-delete-user]
+    verify_jwt = false
+  [functions.auth-email-hook]
+    verify_jwt = false
+  [functions.check-subscription]
+    verify_jwt = false
+  [functions.cleanup-old-listings]
+    verify_jwt = false
+  [functions.create-checkout]
+    verify_jwt = false
+  [functions.customer-portal]
+    verify_jwt = false
+  [functions.generate-brand-studio]
+    verify_jwt = false
+  [functions.generate-brand-studio-v2]
+    verify_jwt = false
+  [functions.generate-higgsfield]
+    verify_jwt = false
+  [functions.generate-image]
+    verify_jwt = false
+  [functions.generate-listing]
+    verify_jwt = false
+  [functions.help-chatbot]
+    verify_jwt = false
+  [functions.send-email]
+    verify_jwt = false
+  [functions.stripe-webhooks]
+    verify_jwt = false
+  [functions.cleanup-deleted-accounts]
+    verify_jwt = false
+  [functions.confirm-delete-account]
+    verify_jwt = false
+  [functions.github-blog-webhook]
+    verify_jwt = false
+  [functions.try-on-avatar]
+    verify_jwt = false
+  [functions.save-avatar]
+    verify_jwt = false
+  [functions.remove-watermark]
+    verify_jwt = false
+  [functions.extension-pair]
+    verify_jwt = false
+  [functions.vinted-account-link]
+    verify_jwt = false
+  [functions.vinted-taxonomy-sync]
+    verify_jwt = false
+  [functions.vinted-push-create]
+    verify_jwt = true
+  [functions.vinted-prefill-suggest]
+    verify_jwt = true
+  [functions.extension-poll-jobs]
+    verify_jwt = false
+  [functions.vinted-push-status]
+    verify_jwt = false
+  [functions.invite-member]
+    verify_jwt = false
+  [functions.accept-invite]
+    verify_jwt = false
+  [functions.revoke-invite]
+    verify_jwt = false
+  [functions.list-org-members]
+    verify_jwt = false
+  [functions.get-invite-link]
+    verify_jwt = false
+  [functions.list-my-orgs]
+    verify_jwt = false
+  [functions.pilot-auto-process]
+    verify_jwt = false
+  [functions.cleanup-old-pilot-drafts]
+    verify_jwt = false
+  [functions.bump-founder]
+    verify_jwt = false
+  [functions.remind-founder-switch]
+    verify_jwt = false
+  [functions.vinted-sync-listings]
+    verify_jwt = false
+  [functions.vinted-sync-sales]
+    verify_jwt = false
+  [functions.link-sale-to-catalog]
+    verify_jwt = false
+  [functions.reconcile-orphan-listings]
+    verify_jwt = false
+  [functions.snapshot-yesterday-progress]
+    verify_jwt = false
